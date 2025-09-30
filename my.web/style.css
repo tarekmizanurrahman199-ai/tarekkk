@@ -1,0 +1,15 @@
+.swiper {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.swiper-slide img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.swiper-slide h3 {
+  margin-top: 10px;
+}
